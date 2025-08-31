@@ -1,0 +1,19 @@
+HOw to do it:
+
+first:
+
+1. plug in your usb kingston drive
+
+2. Now Shutdown you Computer while holding left Shift
+
+3. now start your Computer 
+
+4. now you see your logo start spamming f11 dont hold spam 
+you should spam before it shows the logo 
+
+5. now you see 2 options first is Windows 11 somethig and under it is the kingston 
+usb drive not always kingston deppens what drive u use.
+
+6. after boot you get menu of diffrent kali things just press enter
+
+7. enjoy

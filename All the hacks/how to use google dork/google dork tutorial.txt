@@ -1,0 +1,62 @@
+goodle dork:
+this site:https://dorksearch.com/
+1.prebuild under the text box and next to search 
+2. opens the thing on the left of the screen lets take for example:(
+
+site:pastebin.com admin password	Files Containing Passwords
+(or as a search site:pastebin.com admin password)
+3. press search and find passwords use legaly
+------------------------------------------------------------
+Warnings!!!:
+(dead ass passwords💀💀:2. What are “basically just passwords”
+
+In the context of these dorks, “passwords” usually means:
+
+Login credentials → Username + password combinations for websites, FTP, email, or databases.
+
+Configuration passwords → Admin passwords or secret keys stored in config files (wp-config.php, .env, .cfg).
+
+Encrypted or hashed passwords → Sometimes you might find hashed versions (like root:$6$...) instead of plain text.
+
+So when a dork says it finds “files containing passwords,” it’s looking for any file or page that contains text like a password, key, or login combination, not something you can immediately use.)
+
+--------------------------------------------------
+more info about all of them:1. Default Password List router 2020
+
+Type: A list of default passwords for routers or devices.
+
+Purpose: These are passwords that manufacturers set by default (e.g., “admin/admin” for a router).
+
+Who it’s for: Mostly IT people, network admins, or anyone configuring a router.
+
+Content: Plain text lists of device models and the password used to access them.
+
+2. change-admin-password.sh
+
+Type: A script file (.sh) posted on Pastebin.
+
+Purpose: Automates changing admin passwords on a system.
+
+Content: Commands you can run in a terminal to change passwords, not the passwords themselves (though it might contain examples).
+
+Who it’s for: Developers or sysadmins who want to automate password updates.
+
+3. Search Optimizer and Dork Builder
+
+Type: Instructions or tools for building Google dorks.
+
+Purpose: Helps someone find files, pages, or exposed info using dork queries.
+
+Content: Examples of queries, tips on searching, maybe a list of “search patterns.”
+
+Who it’s for: People learning about SEO, security research, or web scraping.
+
+4. A01:2021 – Broken Access Control
+
+Type: Example of a Pastebin post containing an actual username/password combo.
+
+Purpose: Demonstrates a security example, or in some cases might be a leak.
+
+Content: Actual sensitive info like "username": "admin", "password": "Password"
+
+Who it’s for: Security researchers, or potentially anyone who stumbles upon it (illegal to use on systems you don’t own).

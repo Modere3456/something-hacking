@@ -1,0 +1,154 @@
+──(root㉿kali)-[/home/kali]
+└─# sudo wifite   
+   .               .    
+ .´  ·  .     .  ·  `.  wifite2 2.7.0
+ :  :  :  (¯)  :  :  :  a wireless auditor by derv82
+ `.  ·  ` /¯\ ´  ·  .´  maintained by kimocoder
+   `     /¯¯¯\     ´    https://github.com/kimocoder/wifite2
+
+ [!] Warning: Recommended app hcxdumptool was not found. install @ apt install hcxdumptool
+ [!] Warning: Recommended app hcxpcapngtool was not found. install @ apt install hcxtools
+ [!] Conflicting processes: NetworkManager (PID 1525), wpa_supplicant (PID 1587)
+ [!] If you have problems: kill -9 PID or re-run wifite with --kill
+
+    Interface   PHY   Driver              Chipset                            
+-----------------------------------------------------------------------
+ 1. wlan0       phy0  iwlwifi             Intel Corporation Raptor Lake PCH CNVi WiFi (rev 01)
+
+ [+] Enabling monitor mode on wlan0... enabled!
+
+   NUM                      ESSID   CH  ENCR    PWR    WPS  CLIENT           
+   ---  -------------------------  ---  -----   ----   ---  ------
+     1             DNA-WIFI-840A    11  WPA-P   36db   yes                   
+     2             DNA-WIFI-C7A4     6  WPA-P   36db   yes                   
+     3                 WeeLanOne     1  WPA-P   33db   yes                   
+     4            Kotiboksi_E218     5  WPA-P   33db   yes                   
+     5                    69b608     6  WPA-P   31db   yes    1              
+     6          Deep Hygge 2.4 G     1  WPA-P   29db   yes                   
+     7             DNA-WIFI-EF52     6  WPA-P   27db   yes                   
+     8             DNA-WIFI-F304     1  WPA-P   22db   yes                   
+ [+] Select target(s) (1-8) separated by commas, dashes or all: ^C           
+ [!] Interrupted, Shutting down...
+ [!] Note: Leaving interface in Monitor Mode!
+ [!] To disable Monitor Mode when finished: airmon-ng stop wlan0mon
+                                                                             
+┌──(root㉿kali)-[/home/kali]
+└─# ifconfig
+eth0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether 40:c2:ba:77:d0:f0  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 648  bytes 49984 (48.8 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 648  bytes 49984 (48.8 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlan0mon: flags=867<UP,BROADCAST,NOTRAILERS,RUNNING,PROMISC,ALLMULTI>  mtu 1500
+        unspec 98-BD-80-3D-85-A6-00-4B-00-00-00-00-00-00-00-00  txqueuelen 1000  (UNSPEC)
+        RX packets 770  bytes 272600 (266.2 KiB)
+        RX errors 0  dropped 602  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+                                                                             
+┌──(root㉿kali)-[/home/kali]
+└─# sudo airmon-ng stop wlan0mon
+
+PHY     Interface       Driver          Chipset
+
+phy0    wlan0mon        iwlwifi         Intel Corporation Raptor Lake PCH CNVi WiFi (rev 01)
+                (mac80211 station mode vif enabled on [phy0]wlan0)
+                (mac80211 monitor mode vif disabled for [phy0]wlan0mon)
+
+                                                                                         
+┌──(root㉿kali)-[/home/kali]
+└─# sudo wifite --wpa --dict Downloads/rockyou.txt --kill
+   .               .    
+ .´  ·  .     .  ·  `.  wifite2 2.7.0
+ :  :  :  (¯)  :  :  :  a wireless auditor by derv82
+ `.  ·  ` /¯\ ´  ·  .´  maintained by kimocoder
+   `     /¯¯¯\     ´    https://github.com/kimocoder/wifite2
+
+ [+] option: kill conflicting processes enabled
+ [+] option: using wordlist Downloads/rockyou.txt for cracking
+ [+] option: targeting WPA-encrypted networks
+ [!] Warning: Recommended app hcxdumptool was not found. install @ apt install hcxdumptool                                                                                        
+ [!] Warning: Recommended app hcxpcapngtool was not found. install @ apt install hcxtools
+ [!] Killing 2 conflicting processes
+ [!] stopping NetworkManager (systemctl stop NetworkManager)                             
+ [!] Terminating conflicting process wpa_supplicant (PID 1587)                           
+                                                                                         
+    Interface   PHY   Driver              Chipset                                        
+-----------------------------------------------------------------------
+ 1. wlan0       phy0  iwlwifi             Intel Corporation Raptor Lake PCH CNVi WiFi (rev 01)
+
+ [+] Enabling monitor mode on wlan0... enabled!
+
+   NUM                      ESSID   CH  ENCR    PWR    WPS  CLIENT                       
+   ---  -------------------------  ---  -----   ----   ---  ------
+     1             DNA-WIFI-840A    11  WPA-P   44db   yes                               
+     2             DNA-WIFI-C7A4     6  WPA-P   36db   yes                               
+     3                 WeeLanOne     1  WPA-P   33db   yes                               
+     4                    69b608     6  WPA-P   32db   yes                               
+     5          Deep Hygge 2.4 G     1  WPA-P   29db   yes                               
+     6             DNA-WIFI-EF52     6  WPA-P   29db   yes                               
+     7            Kotiboksi_E218     5  WPA-P   28db   yes                               
+     8         5G_Gateway_201D9D    11  WPA-P   26db   yes                               
+ [+] Select target(s) (1-8) separated by commas, dashes or all: ^C                       
+ [!] Interrupted, Shutting down...
+ [!] Note: Leaving interface in Monitor Mode!
+ [!] To disable Monitor Mode when finished: airmon-ng stop wlan0mon
+ [!] You can restart NetworkManager when finished (service NetworkManager start)
+                                                                                         
+┌──(root㉿kali)-[/home/kali]
+└─# airmon-ng stop wlan0mon
+
+PHY     Interface       Driver          Chipset
+
+phy0    wlan0mon        iwlwifi         Intel Corporation Raptor Lake PCH CNVi WiFi (rev 01)
+                (mac80211 station mode vif enabled on [phy0]wlan0)
+                (mac80211 monitor mode vif disabled for [phy0]wlan0mon)
+
+                                                                                         
+┌──(root㉿kali)-[/home/kali]
+└─# service NetworkManager restart                       
+                                                                                         
+┌──(root㉿kali)-[/home/kali]
+└─# ifconfig
+eth0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether 40:c2:ba:77:d0:f0  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 1440  bytes 109208 (106.6 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 1440  bytes 109208 (106.6 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.123  netmask 255.255.255.0  broadcast 192.168.1.255
+        inet6 fe80::f7f:d798:50a6:3c00  prefixlen 64  scopeid 0x20<link>
+        inet6 2001:14ba:7619:5f00::184  prefixlen 128  scopeid 0x0<global>
+        inet6 2001:14ba:7619:5f00:3ea8:a76b:871a:8728  prefixlen 64  scopeid 0x0<global>
+        ether 98:bd:80:3d:85:a7  txqueuelen 1000  (Ethernet)
+        RX packets 164  bytes 29142 (28.4 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 174  bytes 34791 (33.9 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+                                                                                         
+┌──(root㉿kali)-[/home/kali]
+└─# 

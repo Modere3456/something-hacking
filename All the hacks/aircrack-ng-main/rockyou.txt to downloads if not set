@@ -1,0 +1,88 @@
+
+✅ Step 1: Go to the wordlists folder
+
+
+Open your terminal and run:
+
+
+
+
+
+cd /usr/share/wordlists/
+
+
+
+
+✅ Step 2: Check if rockyou.txt.gz is there
+
+
+Run:
+
+
+
+
+
+ls
+
+
+
+You should see rockyou.txt.gz or rockyou.txt.
+
+
+
+✅ Step 3: Extract it (if needed)
+
+
+If you see rockyou.txt.gz, run:
+
+
+
+
+
+sudo gunzip rockyou.txt.gz
+
+
+
+Now you'll have rockyou.txt in that folder.
+
+
+
+✅ Step 4: Copy it to your Downloads
+
+
+Now run:
+
+
+
+
+
+cp rockyou.txt ~/Downloads/
+
+
+
+
+✅ Step 5: Confirm it's there
+
+
+Run:
+
+
+
+
+
+ls ~/Downloads/
+
+
+
+You should see:
+
+
+
+
+
+rockyou.txt
+
+
+
+
+Boom. You're set. Want to do anything with the file now?

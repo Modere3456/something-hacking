@@ -1,0 +1,28 @@
+Thanks for sharing the full output. From what you've posted, Wifite is working mostly as expected, but it didn't find your wordlist file, which is why it skipped cracking the captured WPA handshake.
+Key issue:
+
+[+] option: wordlist /home/your-username/Downloads/rockyou.txt was not found
+
+This means the path to rockyou.txt is incorrect or the file doesn't exist there.
+Fix:
+
+    Verify the wordlist path: Run the following to locate rockyou.txt:
+
+find / -name "rockyou.txt" 2>/dev/null
+
+Update your command: Replace /home/your-username/Downloads/rockyou.txt with the actual path returned from the find command. For example:
+
+sudo wifite --bssid 8E:72:DF:62:0D:25 --wpa --dict /usr/share/wordlists/rockyou.txt --kill
+
+⚠️ Note: Sometimes rockyou.txt is compressed. If so, unzip it first:
+
+    gunzip /usr/share/wordlists/rockyou.txt.gz
+
+Optional (but recommended):
+
+Install the missing tools for full functionality:
+
+sudo apt install hcxdumptool hcxtools
+
+Would you like help locating the actual rockyou.txt file on your system?
+

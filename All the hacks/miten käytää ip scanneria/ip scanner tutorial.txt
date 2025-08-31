@@ -1,0 +1,51 @@
+ip scanner tutorial:
+ip range: 192.168.2.0 to 192.168.2.255=sun oma Network eli mihin oot yhdistynyt nytten
+your own Network (example:LAptop,phone etc)
+--------------------------------------------
+Kun näät asetus merkin siel ylä kulmassa ip rangen vieressää:
+paina sitä katso kolmesta vaihtoehdosta
+Dispplay etsi sieltä ekasta pöydastä tää ja scannaa uudestaan:
+(alive host tai host with open ports only) ja lopuks (ok)(tulos: se näytää kaiakki
+actiiviset ip addressit sun netissäl)
+----------------------------------------------
+rght clickaa sitä vihreetä ip adressia eli actiivista 
+ja etsi open siellä on vaihto ehtoja paina mitä haluut esim (trace ip addres etsii sen locaation) (Windows shears pääset sen fileihin eli sen systeemiin)
+selitykset:
+Windows shears=Pääset sen koneen fileihin (Mut vaan jos siin on port 445 auki eli esim täs:se on se file samassa kansiossa kun tää:Miten käytää sitä Windows sharea)
+geo locate=voitkatoo sen lokaation
+ping=voit katoo onko se Onlinessa viellä
+------------------------------------------------
+jos haluut eri porteja eli vähän niiku ovia 
+vähän sama kun se 445 et pystyy kattoo Windows sharea:
+ports:
+21,22,23,80,443,8080,455,3389,5900
+meaning of all:
+21 → FTP (file transfer)
+
+22 → SSH (secure shell, remote login for servers)
+
+23 → Telnet (old, insecure remote login — rarely used now)
+
+80 → HTTP (regular websites)
+
+443 → HTTPS (secure websites, almost everything today)
+
+8080 → Alternate HTTP (websites/apps sometimes run here)
+
+3389 → RDP (Remote Desktop for Windows)
+
+5900 → VNC (another remote desktop protocol)
+
+455 → Not a standard one (might be used by custom services)
+Miten käytät kato kuva jossa lukee miten käytät portteja: se file täs ja lue tää
+1.Eka meet asetus logoon 
+2. etsi ports eli toinen niist 
+3.laita: siihen juttuun:21,22,23,80,443,8080,455,3389,5900
+(Kaikki vaiheet numeroina kuvassa)
+--------------------------------------------------------------
+Miten scanaa eri maita mee tähän websiteen:
+sitten eti maa ota mikä vaan range eli se 
+192.168.2.0 to 192.168.2.255 tai eri esim (kiina:211.114.0.0 to 211.145.255.255)
+--------------------------------------------------------------
+MUISTA KÄYTÄÄ VASTUULLISESTI JA EI VOI ESIM KÄYTTÄÄ WHATSAPPIIN TAI DICRODIIN!!!
+ja jos jäi epä selväks:https://www.youtube.com/watch?v=YDp3Np4suO4
